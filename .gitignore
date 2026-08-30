@@ -1,0 +1,11 @@
+# Local/system files
+.DS_Store
+Thumbs.db
+*.log
+
+# Large local backup archive - not part of the deployed site
+01.zip
+
+# Editor/tooling
+.vscode/
+node_modules/
