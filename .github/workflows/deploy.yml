@@ -19,10 +19,10 @@ jobs:
           server: ${{ secrets.FTP_SERVER }}
           username: ${{ secrets.FTP_USERNAME }}
           password: ${{ secrets.FTP_PASSWORD }}
-          # Namecheap shared hosting usually serves the live site from
-          # /public_html/ (or a subfolder for an addon domain) - update
-          # server-dir below to match where thepersonalstudio.com actually lives.
-          server-dir: ./public_html/
+          # The FTP account (psl-deploy@thepersonalstudio.com) is jailed to
+          # /home/atpatqku/thepersonalstudio.com, which is the domain's actual
+          # document root - so the FTP session root IS the site root already.
+          server-dir: ./
           exclude: |
             **/.git*
             **/.git*/**
