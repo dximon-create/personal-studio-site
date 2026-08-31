@@ -48,6 +48,10 @@ const footer = `          <li><a href="/products/">Products</a></li>
           <li><a href="/contact/">Contact</a></li>
           <li><a href="https://thepersonalstudio.co.uk">Garments site</a></li>`;
 
+const contactFooter = `          <li><a href="mailto:info@thepersonalstudio.com">info@thepersonalstudio.com</a></li>
+          <li><a href="mailto:hello@logvey.com">hello@logvey.com</a></li>
+          <li><a href="mailto:hello@datagrave.co.uk">hello@datagrave.co.uk</a></li>`;
+
 const files = walk(__dirname);
 let count = 0;
 for (const file of files) {
@@ -63,6 +67,11 @@ for (const file of files) {
   html = html.replace(
     /<h3>Navigation<\/h3>\s*<ul class="footer-links">[\s\S]*?<\/ul>/,
     `<h3>Navigation</h3>\n        <ul class="footer-links">\n${footer}\n        </ul>`
+  );
+
+  html = html.replace(
+    /<h3>Contact<\/h3>\s*<ul class="footer-links">[\s\S]*?<\/ul>/,
+    `<h3>Contact</h3>\n        <ul class="footer-links">\n${contactFooter}\n        </ul>`
   );
 
   html = html.replace(
