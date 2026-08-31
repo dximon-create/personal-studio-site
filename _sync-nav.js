@@ -14,7 +14,7 @@ function walk(dir, acc = []) {
 function activeFor(file) {
   const rel = path.relative(__dirname, file).replace(/\\/g, "/");
   if (rel === "index.html") return "/";
-  if (rel.startsWith("products") || rel.startsWith("logvey") || rel.startsWith("pressiq") || rel.startsWith("datagrave")) {
+  if (rel.startsWith("products") || rel.startsWith("logvey") || rel.startsWith("pressiq") || rel.startsWith("datagrave") || rel.startsWith("nova")) {
     return "/products/";
   }
   if (rel.startsWith("software")) return "/software/";
@@ -95,6 +95,7 @@ const mirrors = [
   "logvey",
   "pressiq",
   "datagrave",
+  "nova",
 ];
 
 for (const name of mirrors) {
