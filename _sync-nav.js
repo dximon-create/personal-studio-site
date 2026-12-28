@@ -49,7 +49,7 @@ const footer = `          <li><a href="/products/">Products</a></li>
           <li><a href="https://thepersonalstudio.co.uk">Garments site</a></li>`;
 
 const contactFooter = `          <li><a href="mailto:info@thepersonalstudio.com">info@thepersonalstudio.com</a></li>
-          <li><a href="mailto:hello@logvey.com">hello@logvey.com</a></li>
+          <li><a href="mailto:hello@logvey.co.uk">hello@logvey.co.uk</a></li>
           <li><a href="mailto:hello@datagrave.co.uk">hello@datagrave.co.uk</a></li>`;
 
 const files = walk(__dirname);
