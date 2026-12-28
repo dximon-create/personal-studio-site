@@ -3533,3 +3533,10 @@ p {
     transform: none;
   }
 }
+
+/* Keep step numbers clear of the heading on small screens */
+@media (max-width: 899px) {
+  .process-card:has(.process-card__num) {
+    padding-top: 4rem;
+  }
+}
