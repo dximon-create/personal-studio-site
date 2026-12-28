@@ -29,7 +29,6 @@ function navHtml(active) {
     ["/", "Home"],
     ["/products/", "Products"],
     ["/software/", "Software"],
-    ["/garments/", "Garments"],
     ["/about/", "About"],
     ["/contact/", "Contact"],
   ];
@@ -43,10 +42,9 @@ function navHtml(active) {
 
 const footer = `          <li><a href="/products/">Products</a></li>
           <li><a href="/software/">Software</a></li>
-          <li><a href="/garments/">Garments</a></li>
+          <li><a href="/services/">Services</a></li>
           <li><a href="/about/">About</a></li>
-          <li><a href="/contact/">Contact</a></li>
-          <li><a href="https://thepersonalstudio.co.uk">Garments site</a></li>`;
+          <li><a href="/contact/">Contact</a></li>`;
 
 const contactFooter = `          <li><a href="mailto:info@thepersonalstudio.com">info@thepersonalstudio.com</a></li>
           <li><a href="mailto:hello@logvey.co.uk">hello@logvey.co.uk</a></li>
@@ -75,8 +73,8 @@ for (const file of files) {
   );
 
   html = html.replace(
-    /Company website for software systems, digital products, and UK-facing garments coordination\./g,
-    "UK software company. Products for regulated operations, custom systems, and UK-facing garments coordination."
+    /UK software company\. Products for regulated operations, custom systems, and UK-facing garments coordination\./g,
+    "UK software company. We build and run our own products, and make custom software for businesses."
   );
 
   if (html !== before) {
